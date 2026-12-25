@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**nabetkumarofficial-ux/nabetkumarofficial-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Himanshu 👋
 
-Here are some ideas to get you started:
+### Ethical Hacking | Python Development | AI & Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building practical technology projects and learning how systems work.
+
+- 🔐 Exploring ethical hacking and cybersecurity.
+- 🐍 Learning Python and automation.
+- 🤖 Building AI-powered applications.
+- 📊 Exploring data science and analytics.
+- 🚀 Improving my development skills through hands-on projects.
+
+### Technologies I'm Learning
+
+- Python
+- Git & GitHub
+- Linux
+- SQL
+- Streamlit
+- AI & Machine Learning
+- Cybersecurity fundamentals
+
+### Current Focus
+
+Building practical Python applications, exploring cybersecurity concepts, and developing AI-powered tools.
+
+### Connect With Me
+
+- GitHub: https://github.com/nabetkumarofficial-ux
+
+---
+*"Learn continuously. Build practically. Think critically."*
+
